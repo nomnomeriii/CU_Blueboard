@@ -97,7 +97,7 @@ end
 
 group :production do
   # PostgreSQL for Heroku production database
-  gem 'pg', '~> 1.5'
+  gem 'pg', '~> 1.6'
 end
 
 
